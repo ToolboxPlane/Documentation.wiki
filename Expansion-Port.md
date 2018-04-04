@@ -1,3 +1,6 @@
+Pin 1 is in the bottom-left corner.
+Pin 2 is in the upper-left corner.
+
 | Pin | Name | RegisterName | Function    | VoltageLevel | Comment |
 |-----|------|--------------|-------------|--------------|---------|
 | 1   | 5V   |              |             | 5V           | 5V Rail on FC, PDB includes supply
