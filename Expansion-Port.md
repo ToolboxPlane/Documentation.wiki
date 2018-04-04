@@ -1,5 +1,3 @@
-# Expansion Port
-
 | Pin | Name | RegisterName | Function    | VoltageLevel | Comment |
 |-----|------|--------------|-------------|--------------|---------|
 | 1   | 5V   |              |             | 5V           | 5V Rail on FC, PDB includes supply
