@@ -9,3 +9,5 @@
 |7|Yaw|Yaw|
 |8|Pitch|Pitch|
 |9|Roll|Roll|
+|10|Arming|SA|
+|11|Manual Override|SB|
