@@ -5,7 +5,7 @@ Breakout converts 0-5V output to 0-3.3V output
 P = ((U/5V)-0.2)/0.2
 
 ### Air Density
-| Temperature in °C | Air Density in kg/m³ |
+| Temperature in °C | Air Density ρ in kg/m³ |
 |---|---|
 | +30 |	1,1644 |
 | +25 |	1,1839 |
@@ -16,4 +16,4 @@ P = ((U/5V)-0.2)/0.2
 A temperature of 20°C is assumed.
 
 ### Velocity Calculation
-v=sqrt(2*P/\rho)
+v=sqrt(2*P/ρ)
