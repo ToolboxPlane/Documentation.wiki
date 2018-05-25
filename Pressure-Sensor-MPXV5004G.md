@@ -4,6 +4,8 @@ Breakout converts 0-5V output to 0-3.3V output
 ### Static Pressure Calculation
 P[kPa] = ((U/5V)-0.2)/0.2
 
+1V/kPa, 0kPa = 1V
+
 ### Air Density
 | Temperature in °C | Air Density ρ in kg/m³ |
 |---|---|
