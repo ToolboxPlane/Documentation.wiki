@@ -1,4 +1,4 @@
-## Outout Package format
+## Output Package format
 The Flight Controller outputs RadioControlProtocol encoded data on the USB serial port:
 
 The output package is a 10bit, 16Channel Package with the following data:
