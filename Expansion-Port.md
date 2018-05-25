@@ -9,7 +9,7 @@ Pin 2 is in the upper-left corner.
 | 4   | D12  | PB_4         | SPI3_MISO   | 3.3V
 | 5   | A4   | PA_5         | DAC
 | 6   | D11  | PB_5         | SPI3_MOSI   | 3.3V
-| 7   | A3   | PA_4         | DAC
+| 7   | A3   | PA_4         | DAC         | 3.3V         | Differential Pressure Sensor (MPXV5004G) Input
 | 8   | D10  | PA_11        | SPI3_CS     | 3.3V         | PDB ATmega Chip Select
 | 9   | A0   | PA_0
 | 10  | D9   | PA_8         | PWM1/1
