@@ -19,3 +19,5 @@ Pin 2 is in the upper-left corner.
 | 14  | D1   | PA_9         | PWM1/2
 | 15  | D4   | PB_7         | I2C1_SDA    | 5V           | FC main I2C Bus Data, Sensors, Mission Critical
 | 16  | !RST |              | RESET       | 3.3V         | FC Reset, Mission Critical
+
+NOTE: In PDB2/FC4 I2C is on 3.3V logic level
