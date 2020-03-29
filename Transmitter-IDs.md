@@ -7,3 +7,4 @@
 | FrSky-Remote | 56 |
 | Ground-Station | 63 |
 | Power Distribution Board | 74 |
+| Navboard | 91 |
